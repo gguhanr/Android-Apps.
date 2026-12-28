@@ -226,4 +226,4 @@ Test the following application features:
 
 ## 👨‍💻 Developer
 
-**Developed by:** Gowtham M
+**Developed by:** GUHAN S
